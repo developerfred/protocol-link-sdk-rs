@@ -1,0 +1,25 @@
+[package]
+name = "protocolink-core"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+description.workspace = true
+license.workspace = true
+repository.workspace = true
+keywords.workspace = true
+categories.workspace = true
+
+[dependencies]
+protocolink-common = { path = "../protocolink-common" }
+serde = { workspace = true }
+ethers = { workspace = true }
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+paste = { workspace = true }
+strum = { workspace = true }
+strum_macros = { workspace = true }
+rust_decimal = { workspace = true }
+
+[dev-dependencies]
+tokio = { workspace = true }
+protocolink-test-helpers = { path = "../protocolink-test-helpers" }
